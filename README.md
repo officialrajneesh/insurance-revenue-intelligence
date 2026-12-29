@@ -77,6 +77,27 @@ The tolerance is configurable in `src/config.py`.
 - Monthly premium trend
 - Insurer, product, channel and city performance
 
+## Sample output (generated from the committed synthetic data)
+
+The repository includes example artifacts from the pipeline so visitors can inspect the results without running Python:
+
+- [KPI summary](reports/sample_kpi_summary.json)
+- [Reconciliation exceptions (CSV)](reports/sample_reconciliation_exceptions.csv)
+
+| Metric | Sample result |
+|---|---:|
+| Policy records | 101 |
+| Distinct policy IDs | 100 |
+| Issued policy records | 91 |
+| Expected premium on issued records | INR 940,255.95 |
+| Collected premium on issued records | INR 847,612.65 |
+| Reconciled issued records | 68 |
+| Reconciliation rate | 74.73% |
+| Exception records | 23 |
+| Diagnostic amount at risk | INR 93,893.30 |
+
+These figures are calculated from the synthetic sample committed in `data/raw/policies.csv`. They are demonstration outputs, not actual company results. The diagnostic amount is not confirmed loss or recoverable revenue.
+
 ## SQL
 Run `sql/analysis.sql` against `data/processed/policies_clean.csv` imported into PostgreSQL as `policies_clean`. The SQL file contains examples of:
 - Monthly trend analysis
