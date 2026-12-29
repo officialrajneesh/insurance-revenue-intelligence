@@ -2,7 +2,7 @@
 
 An end-to-end portfolio project for insurance business analytics, premium reconciliation, data quality monitoring and revenue intelligence.
 
-> **Dataset note:** The committed CSV is a compact 294-row synthetic sample for demonstration. No real customer, insurer or employer data is included. The project does not claim real business outcomes.
+> **Dataset note:** The committed CSV is a compact 101-row synthetic sample for demonstration. No real customer, insurer or employer data is included. The project does not claim real business outcomes.
 
 ## Business problem
 Insurance operations teams often reconcile policy issuance and premium files from multiple systems. Inconsistent records, missing collections, duplicate policy IDs and premium differences can delay reporting and hide potential revenue leakage.
