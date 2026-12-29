@@ -1,0 +1,11 @@
+{
+  "policy_records": 101,
+  "distinct_policy_ids": 100,
+  "issued_policy_records": 91,
+  "expected_premium_issued": 940255.95,
+  "collected_premium_issued": 847612.65,
+  "reconciled_issued_records": 68,
+  "reconciliation_rate_pct": 74.73,
+  "exception_records": 23,
+  "amount_at_risk_diagnostic": 93893.3
+}
