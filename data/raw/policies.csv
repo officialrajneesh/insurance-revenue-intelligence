@@ -1,0 +1,101 @@
+policy_id,issue_date,insurer,dealer_id,city,channel,product,policy_status,gross_premium,discount_pct,expected_premium,collected_premium
+POL-000001,2025-01-05,Apex General,DLR-001,Delhi,Dealer,Private Car,Issued,10000,10,9000,9000
+POL-000002,2025-01-06,Northstar Insurance,DLR-002,Gurugram,Online,Two-Wheeler,Issued,5000,5,4750,4600
+POL-000003,2025-01-07,Unity Assurance,DLR-003,Jaipur,Agent,Commercial Vehicle,Issued,15000,10,13500,
+POL-000004,2025-01-08,Summit General,DLR-004,Pune,Dealer,Private Car,Pending,8000,5,7600,7600
+POL-000005,2025-01-09,Pioneer Protect,DLR-005,Chandigarh,Dealer,Two-Wheeler,Issued,6000,0,6000,6000
+POL-000006,2025-01-10,Apex General,DLR-006,Delhi,Online,Private Car,Issued,12000,7.5,11100,11100
+POL-000007,2025-01-11,Northstar Insurance,DLR-007,Bengaluru,Agent,Two-Wheeler,Issued,4000,10,3600,3600
+POL-000008,2025-01-12,Unity Assurance,DLR-008,Hyderabad,Dealer,Commercial Vehicle,Issued,18000,12.5,15750,15900
+POL-000009,2025-01-13,Summit General,DLR-009,Lucknow,Online,Private Car,Cancelled,9000,5,8550,8550
+POL-000010,2025-01-14,Pioneer Protect,DLR-010,Pune,Dealer,Two-Wheeler,Issued,5500,10,4950,4950
+POL-000011,2025-02-02,Apex General,DLR-011,Delhi,Dealer,Private Car,Issued,11000,10,9900,9900
+POL-000012,2025-02-03,Northstar Insurance,DLR-012,Gurugram,Agent,Two-Wheeler,Issued,4500,5,4275,4275
+POL-000013,2025-02-04,Unity Assurance,DLR-013,Jaipur,Online,Commercial Vehicle,Issued,16000,10,14400,,
+POL-000014,2025-02-05,Summit General,DLR-014,Pune,Dealer,Private Car,Issued,7000,0,7000,7000
+POL-000015,2025-02-06,Pioneer Protect,DLR-015,Chandigarh,Agent,Two-Wheeler,Issued,6500,15,5525,5400
+POL-000016,2025-02-07,Apex General,DLR-016,Delhi,Online,Private Car,Failed,12500,5,11875,11875
+POL-000017,2025-02-08,Northstar Insurance,DLR-017,Bengaluru,Dealer,Two-Wheeler,Issued,5200,10,4680,4680
+POL-000018,2025-02-09,Unity Assurance,DLR-018,Hyderabad,Agent,Commercial Vehicle,Issued,20000,10,18000,18000
+POL-000019,2025-02-10,Summit General,DLR-019,Lucknow,Online,Private Car,Issued,8500,7.5,7862.5,7862.5
+POL-000020,2025-02-11,Pioneer Protect,DLR-020,Pune,Dealer,Two-Wheeler,Issued,4800,5,4560,4560
+POL-000021,2025-03-01,Apex General,DLR-021,Delhi,Dealer,Private Car,Issued,13000,10,11700,11700
+POL-000022,2025-03-02,Northstar Insurance,DLR-022,Gurugram,Online,Two-Wheeler,Issued,5600,10,5040,5040
+POL-000023,2025-03-03,Unity Assurance,DLR-023,Jaipur,Agent,Commercial Vehicle,Issued,17500,5,16625,16625
+POL-000024,2025-03-04,Summit General,DLR-024,Pune,Dealer,Private Car,Issued,9200,10,8280,8000
+POL-000025,2025-03-05,Pioneer Protect,DLR-025,Chandigarh,Online,Two-Wheeler,Issued,6200,5,5890,5890
+POL-000026,2025-03-06,Apex General,DLR-026,Delhi,Agent,Private Car,Issued,10500,0,10500,10500
+POL-000027,2025-03-07,Northstar Insurance,DLR-027,Bengaluru,Dealer,Two-Wheeler,Issued,4300,10,3870,3870
+POL-000028,2025-03-08,Unity Assurance,DLR-028,Hyderabad,Online,Commercial Vehicle,Pending,19000,10,17100,17100
+POL-000029,2025-03-09,Summit General,DLR-029,Lucknow,Agent,Private Car,Issued,7800,5,7410,7410
+POL-000030,2025-03-10,Pioneer Protect,DLR-030,Pune,Dealer,Two-Wheeler,Issued,5100,10,4590,4590
+POL-000031,2025-04-01,Apex General,DLR-031,Delhi,Dealer,Private Car,Issued,14000,10,12600,12600
+POL-000032,2025-04-02,Northstar Insurance,DLR-032,Gurugram,Agent,Two-Wheeler,Issued,4700,5,4465,4465
+POL-000033,Unity Assurance,DLR-033,Jaipur,Online,Commercial Vehicle,Issued,16500,10,14850,14850
+POL-000034,2025-04-04,Summit General,DLR-034,Pune,Dealer,Private Car,Issued,8800,5,8360,8360
+POL-000035,2025-04-05,Pioneer Protect,DLR-035,Chandigarh,Online,Two-Wheeler,Issued,5900,10,5310,5310
+POL-000036,2025-04-06,Apex General,DLR-036,Delhi,Agent,Private Car,Issued,11500,7.5,10637.5,10637.5
+POL-000037,2025-04-07,Northstar Insurance,DLR-037,Bengaluru,Dealer,Two-Wheeler,Issued,4100,0,4100,4100
+POL-000038,2025-04-08,Unity Assurance,DLR-038,Hyderabad,Online,Commercial Vehicle,Issued,21000,10,18900,18900
+POL-000039,2025-04-09,Summit General,DLR-039,Lucknow,Agent,Private Car,Issued,8200,5,7790,7790
+POL-000040,2025-04-10,Pioneer Protect,DLR-040,Pune,Dealer,Two-Wheeler,Issued,5300,10,4770,4770
+POL-000041,2025-05-01,Apex General,DLR-041,Delhi,Dealer,Private Car,Issued,12500,10,11250,11250
+POL-000042,2025-05-02,Northstar Insurance,DLR-042,Gurugram,Online,Two-Wheeler,Issued,4900,5,4655,4655
+POL-000043,Unity Assurance,DLR-043,Jaipur,Agent,Commercial Vehicle,Issued,18500,10,16650,16650
+POL-000044,2025-05-04,Summit General,DLR-044,Pune,Dealer,Private Car,Issued,9600,7.5,8880,8880
+POL-000045,2025-05-05,Pioneer Protect,DLR-045,Chandigarh,Online,Two-Wheeler,Issued,6100,10,5490,5490
+POL-000046,2025-05-06,Apex General,DLR-046,Delhi,Agent,Private Car,Issued,10800,5,10260,10260
+POL-000047,2025-05-07,Northstar Insurance,DLR-047,Bengaluru,Dealer,Two-Wheeler,Issued,4400,10,3960,3960
+POL-000048,2025-05-08,Unity Assurance,DLR-048,Hyderabad,Online,Commercial Vehicle,Issued,19500,10,17550,17550
+POL-000049,2025-05-09,Summit General,DLR-049,Lucknow,Agent,Private Car,Issued,8700,5,8265,8265
+POL-000050,2025-05-10,Pioneer Protect,DLR-050,Pune,Dealer,Two-Wheeler,Issued,5400,10,4860,4860
+POL-000051,2025-06-01,Apex General,DLR-051,Delhi,Dealer,Private Car,Issued,13200,10,11880,11880
+POL-000052,2025-06-02,Northstar Insurance,DLR-052,Gurugram,Online,Two-Wheeler,Issued,5100,5,4845,4845
+POL-000053,Unity Assurance,DLR-053,Jaipur,Agent,Commercial Vehicle,Issued,17200,10,15480,15480
+POL-000054,2025-06-04,Summit General,DLR-054,Pune,Dealer,Private Car,Issued,9100,10,8190,8190
+POL-000055,2025-06-05,Pioneer Protect,DLR-055,Chandigarh,Online,Two-Wheeler,Issued,6400,5,6080,6080
+POL-000056,2025-06-06,Apex General,DLR-056,Delhi,Agent,Private Car,Issued,11800,10,10620,10620
+POL-000057,2025-06-07,Northstar Insurance,DLR-057,Bengaluru,Dealer,Two-Wheeler,Issued,4600,10,4140,4140
+POL-000058,Unity Assurance,DLR-058,Hyderabad,Online,Commercial Vehicle,Issued,20500,10,18450,18450
+POL-000059,2025-06-09,Summit General,DLR-059,Lucknow,Agent,Private Car,Issued,8900,5,8455,8455
+POL-000060,2025-06-10,Pioneer Protect,DLR-060,Pune,Dealer,Two-Wheeler,Issued,5700,10,5130,5130
+POL-000061,2025-07-01,Apex General,DLR-061,Delhi,Dealer,Private Car,Issued,14500,10,13050,13050
+POL-000062,2025-07-02,Northstar Insurance,DLR-062,Gurugram,Online,Two-Wheeler,Issued,5300,5,5035,5035
+POL-000063,Unity Assurance,DLR-063,Jaipur,Agent,Commercial Vehicle,Issued,18000,10,16200,16200
+POL-000064,2025-07-04,Summit General,DLR-064,Pune,Dealer,Private Car,Issued,9800,5,9310,9310
+POL-000065,2025-07-05,Pioneer Protect,DLR-065,Chandigarh,Online,Two-Wheeler,Issued,6600,10,5940,5940
+POL-000066,2025-07-06,Apex General,DLR-066,Delhi,Agent,Private Car,Issued,12100,10,10890,10890
+POL-000067,2025-07-07,Northstar Insurance,DLR-067,Bengaluru,Dealer,Two-Wheeler,Issued,4800,5,4560,4560
+POL-000068,Unity Assurance,DLR-068,Hyderabad,Online,Commercial Vehicle,Issued,21500,10,19350,19350
+POL-000069,2025-07-09,Summit General,DLR-069,Lucknow,Agent,Private Car,Issued,9000,10,8100,8100
+POL-000070,2025-07-10,Pioneer Protect,DLR-070,Pune,Dealer,Two-Wheeler,Issued,5900,5,5605,5605
+POL-000071,2025-08-01,Apex General,DLR-071,Delhi,Dealer,Private Car,Issued,15000,10,13500,13500
+POL-000072,2025-08-02,Northstar Insurance,DLR-072,Gurugram,Online,Two-Wheeler,Issued,5500,5,5225,5225
+POL-000073,Unity Assurance,DLR-073,Jaipur,Agent,Commercial Vehicle,Issued,19000,10,17100,17100
+POL-000074,2025-08-04,Summit General,DLR-074,Pune,Dealer,Private Car,Issued,10200,10,9180,9180
+POL-000075,Pioneer Protect,DLR-075,Chandigarh,Online,Two-Wheeler,Issued,6800,5,6460,6460
+POL-000076,Apex General,DLR-076,Delhi,Agent,Private Car,Issued,12400,10,11160,11160
+POL-000077,Northstar Insurance,DLR-077,Bengaluru,Dealer,Two-Wheeler,Issued,5000,5,4750,4750
+POL-000078,Unity Assurance,DLR-078,Hyderabad,Online,Commercial Vehicle,Issued,22500,10,20250,20250
+POL-000079,Summit General,DLR-079,Lucknow,Agent,Private Car,Issued,9300,5,8835,8835
+POL-000080,Pioneer Protect,DLR-080,Pune,Dealer,Two-Wheeler,Issued,6100,10,5490,5490
+POL-000081,Apex General,DLR-001,Delhi,Dealer,Private Car,Issued,10000,10,9000,9000
+POL-000082,Northstar Insurance,DLR-002,Gurugram,Online,Two-Wheeler,Issued,5000,5,4750,4750
+POL-000083,Unity Assurance,DLR-003,Jaipur,Agent,Commercial Vehicle,Issued,15000,10,13500,13500
+POL-000084,Summit General,DLR-004,Pune,Dealer,Private Car,Issued,8000,5,7600,7600
+POL-000085,Pioneer Protect,DLR-005,Chandigarh,Dealer,Two-Wheeler,Issued,6000,0,6000,6000
+POL-000086,Apex General,DLR-006,Delhi,Online,Private Car,Issued,12000,7.5,11100,11100
+POL-000087,Northstar Insurance,DLR-007,Bengaluru,Agent,Two-Wheeler,Issued,4000,10,3600,3600
+POL-000088,Unity Assurance,DLR-008,Hyderabad,Dealer,Commercial Vehicle,Issued,18000,12.5,15750,15750
+POL-000089,Summit General,DLR-009,Lucknow,Online,Private Car,Issued,9000,5,8550,8550
+POL-000090,Pioneer Protect,DLR-010,Pune,Dealer,Two-Wheeler,Issued,5500,10,4950,4950
+POL-000091,Apex General,DLR-011,Delhi,Dealer,Private Car,Issued,11000,10,9900,9900
+POL-000092,Northstar Insurance,DLR-012,Gurugram,Agent,Two-Wheeler,Issued,4500,5,4275,4275
+POL-000093,Unity Assurance,DLR-013,Jaipur,Online,Commercial Vehicle,Issued,16000,10,14400,14400
+POL-000094,Summit General,DLR-014,Pune,Dealer,Private Car,Issued,7000,0,7000,7000
+POL-000095,Pioneer Protect,DLR-015,Chandigarh,Agent,Two-Wheeler,Issued,6500,15,5525,5525
+POL-000096,Apex General,DLR-016,Delhi,Online,Private Car,Issued,12500,5,11875,11875
+POL-000097,Northstar Insurance,DLR-017,Bengaluru,Dealer,Two-Wheeler,Issued,5200,10,4680,4680
+POL-000098,Unity Assurance,DLR-018,Hyderabad,Agent,Commercial Vehicle,Issued,20000,10,18000,18000
+POL-000099,Summit General,DLR-019,Lucknow,Online,Private Car,Issued,8500,7.5,7862.5,7862.5
+POL-000100,Pioneer Protect,DLR-020,Pune,Dealer,Two-Wheeler,Issued,4800,5,4560,4560
